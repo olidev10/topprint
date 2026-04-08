@@ -13,6 +13,13 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
   ]),
+  {
+    rules: {
+      // Custom rules can be added here.
+      "@typescript-eslint/ban-ts-comment": "error"
+    }
+  }
+  
 ]);
 
 export default eslintConfig;
